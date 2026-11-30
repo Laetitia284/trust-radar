@@ -74,17 +74,17 @@ Was das für den Anbieter bedeutet: Seit 2024 läuft die Uhr bis Juli 2027, und 
 
 | Datum | Unternehmen | Signal | Modul | Ansatz für den Anbieter |
 | --- | --- | --- | --- | --- |
-| 28.11. | CominGaïa | Mutmaßliches Leck mit 2.117 KYC-Akten und Ausweiskopien | ePass/NFC, Auto Video | Prüfung ohne gespeicherte Ausweiskopien |
-| 28.11. | lePERMISLIBRE | Bestätigtes Leck mit Ausweisen und Führerscheinakten | Auto Video | Minimale Datenspeicherung |
-| 27.11. | SFR (Übernahme durch Orange, Bouygues Telecom, Free) | Kundenmigration nach Übernahme für 20,35 Mrd. €, Abschluss 2. Halbjahr 2027 | Auto Video, ReIdent | Digitales Onboarding für die Migration, Schutz vor SIM-Swap |
-| 20.11. | Banque Delubac | Cyberangriff, Kundendaten kompromittiert; 2025 bereits ACPR-Bußgeld von 600.000 € | ReIdent | Re-Identifizierung bei riskanten Vorgängen |
-| 7.–16.11. | Aréas, Macif-Tochter, Qare | Datenlecks bei Versicherten | Auto Video, ReIdent | Abschluss und Schadensabwicklung absichern |
-| 3.11. | AFIB | Leck bei Kredit- und Versicherungsmaklern | Auto Video | Identitätsprüfung für Vermittler |
-| 6.10. | Treezor (an Shares verkauft) | Neuer Eigentümer, liefert Onboarding als White Label | ePass/NFC, eID/EUDI | Wahrscheinliche Lieferantenprüfung nutzen |
-| 6.10. | Spiko | Series B über 90 Mio. USD | Auto Video | KYC-Onboarding im großen Maßstab |
-| 10.08. | Revolut | Französische Banklizenz, rund 8 Mio. Kunden in Frankreich | eID/EUDI, ePass/NFC | Länderübergreifende, AMLR-konforme Strecke |
-| 2026 | LCL, Crédit Agricole | Kontoeröffnung zu 100 % per Smartphone | Auto Video, eID/EUDI | Migration vor Juli 2027 |
-| 1.07. | Krypto-Anbieter | Ende der MiCA-Übergangsfrist: nur 83 von 117 PSAN mit MiCA-Lizenz | ePass/NFC | KYC nach europäischem Standard |
+| 28.11. | CominGaïa | Mutmaßliches Leck mit 2.117 KYC-Akten und Ausweiskopien | NFC-Chipprüfung, Video-Ident (automatisiert) | Prüfung ohne gespeicherte Ausweiskopien |
+| 28.11. | lePERMISLIBRE | Bestätigtes Leck mit Ausweisen und Führerscheinakten | Video-Ident (automatisiert) | Minimale Datenspeicherung |
+| 27.11. | SFR (Übernahme durch Orange, Bouygues Telecom, Free) | Kundenmigration nach Übernahme für 20,35 Mrd. €, Abschluss 2. Halbjahr 2027 | Video-Ident (automatisiert), Identitäts-Wiederverwendung | Digitales Onboarding für die Migration, Schutz vor SIM-Swap |
+| 20.11. | Banque Delubac | Cyberangriff, Kundendaten kompromittiert; 2025 bereits ACPR-Bußgeld von 600.000 € | Identitäts-Wiederverwendung | Re-Identifizierung bei riskanten Vorgängen |
+| 7.–16.11. | Aréas, Macif-Tochter, Qare | Datenlecks bei Versicherten | Video-Ident (automatisiert), Identitäts-Wiederverwendung | Abschluss und Schadensabwicklung absichern |
+| 3.11. | AFIB | Leck bei Kredit- und Versicherungsmaklern | Video-Ident (automatisiert) | Identitätsprüfung für Vermittler |
+| 6.10. | Treezor (an Shares verkauft) | Neuer Eigentümer, liefert Onboarding als White Label | NFC-Chipprüfung, eID/EUDI | Wahrscheinliche Lieferantenprüfung nutzen |
+| 6.10. | Spiko | Series B über 90 Mio. USD | Video-Ident (automatisiert) | KYC-Onboarding im großen Maßstab |
+| 10.08. | Revolut | Französische Banklizenz, rund 8 Mio. Kunden in Frankreich | eID/EUDI, NFC-Chipprüfung | Länderübergreifende, AMLR-konforme Strecke |
+| 2026 | LCL, Crédit Agricole | Kontoeröffnung zu 100 % per Smartphone | Video-Ident (automatisiert), eID/EUDI | Migration vor Juli 2027 |
+| 1.07. | Krypto-Anbieter | Ende der MiCA-Übergangsfrist: nur 83 von 117 PSAN mit MiCA-Lizenz | NFC-Chipprüfung | KYC nach europäischem Standard |
 
 > *Vokabeln: mutmaßlich = présumé · Bußgeld = amende · Schadensabwicklung = gestion des sinistres · Vermittler = intermédiaires · Lieferantenprüfung = revue des fournisseurs · Übergangsfrist = période transitoire*
 
@@ -94,7 +94,7 @@ Laut dem Identity Fraud Report 2026–2027 von Sumsub (18.11.) stieg Deepfake-Be
 
 > *Vokabeln: stößt an ihre Grenzen = atteint ses limites*
 
-Für den Anbieter heißt das: Die NFC-Prüfung des Chips (ePass) und das Selfie-Video mit gesprochenem Zufallswort (Auto Video) sind genau die Antwort auf diese Entwicklung. Der Betrug durch falsche Bankberater bleibt in Frankreich ein großes Thema, wie die M6-Sendung „Capital“ am 29.11. zeigte.
+Für den Anbieter heißt das: Die NFC-Prüfung des Chips und das automatisierte Selfie-Video sind genau die Antwort auf diese Entwicklung. Der Betrug durch falsche Bankberater bleibt in Frankreich ein großes Thema, wie die M6-Sendung „Capital“ am 29.11. zeigte.
 
 > *Vokabeln: falsche Bankberater = faux conseillers bancaires*
 
@@ -102,7 +102,7 @@ Laut dem Bericht des Observatoire de la sécurité des moyens de paiement der Ba
 
 > *Vokabeln: Zahlungsbetrug = fraude aux moyens de paiement · Manipulationsbetrug = fraude par manipulation · Empfängerprüfung = vérification du bénéficiaire*
 
-Bei Versicherungen identifizierte die ALFA 2025 Betrug in Höhe von 946,3 Mio. € (+4,9 %), davon 627 Mio. € in der Sachversicherung. In der Lebensversicherung hat sich der Betrug auf 24,8 Mio. € fast verdoppelt; Identitätsdiebstahl ist dort die häufigste Masche, 98 % der Fälle betreffen Sparverträge. Für ReIdent ist das ein starkes Argument: Re-Identifizierung vor jeder Auszahlung. [JeChange](https://www.jechange.fr/banques/news/fraude-assurance-vie-presque-doublee-2025-usurpation-identite-faux-rib)
+Bei Versicherungen identifizierte die ALFA 2025 Betrug in Höhe von 946,3 Mio. € (+4,9 %), davon 627 Mio. € in der Sachversicherung. In der Lebensversicherung hat sich der Betrug auf 24,8 Mio. € fast verdoppelt; Identitätsdiebstahl ist dort die häufigste Masche, 98 % der Fälle betreffen Sparverträge. Für Identitäts-Wiederverwendung ist das ein starkes Argument: Re-Identifizierung vor jeder Auszahlung. [JeChange](https://www.jechange.fr/banques/news/fraude-assurance-vie-presque-doublee-2025-usurpation-identite-faux-rib)
 
 > *Vokabeln: Sachversicherung = assurance IARD · Identitätsdiebstahl = usurpation d'identité · Masche = procédé · Sparverträge = contrats d'épargne · Auszahlung = versement*
 
@@ -110,14 +110,14 @@ Bei Versicherungen identifizierte die ALFA 2025 Betrug in Höhe von 946,3 Mio. �
 
 | Branche | Pflicht oder Lage in Frankreich | Modul | Chance für den Anbieter |
 | --- | --- | --- | --- |
-| Banken & Neobanken | Fernidentifizierung per eID (substanziell oder hoch) oder PVID; ab 10.07.2027 AMLR; Manipulationsbetrug 516 Mio. € (2025) | eID/EUDI, ePass, ReIdent | AMLR-Migration, Re-Identifizierung bei riskanten Überweisungen |
-| Versicherungen | Identitätsdiebstahl ist die häufigste Betrugsart in der Lebensversicherung | ReIdent, Auto Video | Prüfung vor Auszahlungen und Rückkäufen |
-| Telekom | Loi narcotrafic vom 13.06.2025 (Art. 29): Pflicht zur Überprüfung der Identität, auch bei Prepaid, sonst bis 75.000 € Geldstrafe; Durchführungsdekret steht noch aus. Gerichte verlangen eine Identitätsprüfung beim SIM-Tausch, auch bei eSIM | Auto Video, ePass, ReIdent | Prepaid-Aktivierung, eSIM-Ausgabe, SIM-Tausch |
-| Online-Glücksspiel (ANJ) | Identitäts- und Altersprüfung für jedes Spielerkonto | Auto Video, ePass | Schnelles automatisches Onboarding |
-| Krypto (MiCA) | Europäischer KYC-Standard für lizenzierte Anbieter | ePass, eID/EUDI | Paneuropäische Strecke |
+| Banken & Neobanken | Fernidentifizierung per eID (substanziell oder hoch) oder PVID; ab 10.07.2027 AMLR; Manipulationsbetrug 516 Mio. € (2025) | eID/EUDI, NFC-Chipprüfung, Identitäts-Wiederverwendung | AMLR-Migration, Re-Identifizierung bei riskanten Überweisungen |
+| Versicherungen | Identitätsdiebstahl ist die häufigste Betrugsart in der Lebensversicherung | Identitäts-Wiederverwendung, Video-Ident (automatisiert) | Prüfung vor Auszahlungen und Rückkäufen |
+| Telekom | Loi narcotrafic vom 13.06.2025 (Art. 29): Pflicht zur Überprüfung der Identität, auch bei Prepaid, sonst bis 75.000 € Geldstrafe; Durchführungsdekret steht noch aus. Gerichte verlangen eine Identitätsprüfung beim SIM-Tausch, auch bei eSIM | Video-Ident (automatisiert), NFC-Chipprüfung, Identitäts-Wiederverwendung | Prepaid-Aktivierung, eSIM-Ausgabe, SIM-Tausch |
+| Online-Glücksspiel (ANJ) | Identitäts- und Altersprüfung für jedes Spielerkonto | Video-Ident (automatisiert), NFC-Chipprüfung | Schnelles automatisches Onboarding |
+| Krypto (MiCA) | Europäischer KYC-Standard für lizenzierte Anbieter | NFC-Chipprüfung, eID/EUDI | Paneuropäische Strecke |
 | Plattformen | Verbot unter 15 Jahren gekippt; Arcom-Referenzrahmen für Erotikseiten bleibt | eigene Wallet | Altersnachweis mit doppelter Anonymität beobachten |
-| Gesundheit | App carte Vitale seit 23.11.2026 bei FranceConnect anerkannt | Auto Video, ReIdent | Mutuelles, Telemedizin |
-| Arbeitgeber & Zeitarbeit | Echtheit des Aufenthaltstitels ausländischer Beschäftigter prüfen | ePass (Aufenthaltstitel) | Digitales Mitarbeiter-Onboarding |
+| Gesundheit | App carte Vitale seit 23.11.2026 bei FranceConnect anerkannt | Video-Ident (automatisiert), Identitäts-Wiederverwendung | Mutuelles, Telemedizin |
+| Arbeitgeber & Zeitarbeit | Echtheit des Aufenthaltstitels ausländischer Beschäftigter prüfen | NFC-Chipprüfung (Aufenthaltstitel) | Digitales Mitarbeiter-Onboarding |
 
 Quellen: [Loi narcotrafic und Prepaid-SIM](https://www.jechange.fr/telecom/mobile/news/carte-sim-prepayee-piece-identite-loi-narcotrafic-verification) · [SIM-Tausch-Urteile](https://kohenavocats.fr/2026/09/12/detournement-carte-sim-arnaque-esim-recours/) · [Conseil constitutionnel](https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-911-dc-du-14-aout-2026-communique-de-presse) · [ANJ](https://www.jouerenlignefr.org/blog/regulations-anj-verification-identite-jeux-en-ligne)
 
@@ -156,13 +156,13 @@ Quellen: [Loi narcotrafic und Prepaid-SIM](https://www.jechange.fr/telecom/mobil
 - **EUDI Wallet:** Die Mitgliedstaaten müssen bis Ende 2026 eine Wallet bereitstellen. Bis Ende 2027 müssen regulierte Branchen (Banken, Telekom, öffentliche Dienste) und sehr große Plattformen sie zur Identifizierung akzeptieren.
 - **Frankreich:** France Identité überschritt Anfang Oktober 5 Mio. Nutzer, ein Starttermin für die EUDI-Wallet steht noch nicht fest. Seit dem 23.11.2026 ist die App carte Vitale als Identitätsanbieter bei FranceConnect anerkannt; die Aktivierung kann per Video von Ausweis und Gesicht erfolgen.
 - **Deutschland:** Die Wallet d-you startet Anfang Januar 2027 mit rund 40 Partnern; der Bundestag beriet das Durchführungsgesetz am 23.09.2026 in erster Lesung.
-- **Offene Frage für den Anbieter:** Sein eID-Ablauf ist für den deutschen Online-Ausweis gebaut. Ob die französische CNIe (mit NFC-Chip) über ePass und France Identité nutzbar ist, sollte mit dem Produktteam geklärt werden.
+- **Offene Frage für den Anbieter:** Sein eID-Ablauf ist für den deutschen Online-Ausweis gebaut. Ob die französische CNIe (mit NFC-Chip) über NFC-Chipprüfung und France Identité nutzbar ist, sollte mit dem Produktteam geklärt werden.
 
 > *Vokabeln: Durchführungsgesetz = loi d'application · erste Lesung = première lecture*
 
 Die Fristen im Detail: Bis zum 24.12.2026 muss jeder Mitgliedstaat eine Wallet anbieten, bis zum 24.12.2027 müssen Banken, Versicherer, Telekom-, Gesundheits-, Verkehrs- und Energieanbieter sowie sehr große Plattformen sie akzeptieren. In Frankreich soll France Identité Ende 2026 zur EUDI-Wallet werden; auf FranceConnect+ gibt es heute zwei Identitätsanbieter, France Identité und L'Identité Numérique La Poste. [donneespersonnelles.fr](https://www.donneespersonnelles.fr/portefeuille-europeen-identite-numerique) · [Code Confiance](https://www.codeconfiance.com/2026/04/14/france-identite-wallets-prives-banques-plateformes-ou-en-est-vraiment-lidentite-numerique-en-france/)
 
-Für KYC-Anbieter gibt es drei Integrationswege für France Identité: FranceConnect+ als Identitätsanbieter, direktes Auslesen der CNIe per NFC oder künftig ein EUDI-Connector. Die beiden letzten entsprechen genau ePass und dem EUDI-Connector des Anbieters. Risiko: Ein kostenloser, staatlich signierter Nachweis senkt den Wert reiner Foto- und Selfie-Prüfungen. [Datakeen](https://www.datakeen.co/blog/france-identite-integration)
+Für KYC-Anbieter gibt es drei Integrationswege für France Identité: FranceConnect+ als Identitätsanbieter, direktes Auslesen der CNIe per NFC oder künftig ein EUDI-Anbindung. Die beiden letzten entsprechen genau NFC-Chipprüfung und dem EUDI-Anbindung des Anbieters. Risiko: Ein kostenloser, staatlich signierter Nachweis senkt den Wert reiner Foto- und Selfie-Prüfungen. [Datakeen](https://www.datakeen.co/blog/france-identite-integration)
 
 Deutschland: Der Bundestag hat das Digitale Identitätengesetz am 15.10.2026 beschlossen; laut dem Anbieter entfällt damit voraussichtlich ab Dezember 2026 die Referenzüberweisung bei der Identifizierung per QES.
 
@@ -184,7 +184,7 @@ Deutschland: Der Bundestag hat das Digitale Identitätengesetz am 15.10.2026 bes
 
 > *Vokabeln: Umbruch = transition · staatsnah = proche de l'État · Vertrauensmarke = marque de confiance*
 
-Laut dem Anbieter Datakeen sind 2026 sechs KYC-Anbieter in Frankreich am präsentesten: Datakeen, IDnow, Onfido, Namirial, Ubble (Checkout) und Docaposte. PVID-zertifiziert sind IDnow, Namirial, Docaposte und Ubble. Datakeen wirbt damit, dass Ubble keine NFC-Prüfung anbietet, obwohl französische Personalausweise seit August 2021 einen NFC-Chip haben: eine Lücke, die der Anbieter mit ePass füllen kann. [Datakeen](https://www.datakeen.co/blog/comparatif-logiciels-kyc-2026) · [Meelo](https://getmeelo.com/articles-blogs/meilleurs-outils-kyb-france)
+Laut dem Anbieter Datakeen sind 2026 sechs KYC-Anbieter in Frankreich am präsentesten: Datakeen, IDnow, Onfido, Namirial, Ubble (Checkout) und Docaposte. PVID-zertifiziert sind IDnow, Namirial, Docaposte und Ubble. Datakeen wirbt damit, dass Ubble keine NFC-Prüfung anbietet, obwohl französische Personalausweise seit August 2021 einen NFC-Chip haben: eine Lücke, die der Anbieter mit NFC-Chipprüfung füllen kann. [Datakeen](https://www.datakeen.co/blog/comparatif-logiciels-kyc-2026) · [Meelo](https://getmeelo.com/articles-blogs/meilleurs-outils-kyb-france)
 
 IDnow beschäftigt rund 130 Mitarbeiter in Frankreich (Cesson-Sévigné) und hat im April 2026 eine Absichtserklärung mit France Titres zur französischen EUDI-Wallet unterzeichnet, ebenso wie Namirial, Thales, Atos und andere. Weitere französische Nischenanbieter: Meelo (Betrugsprüfung, KYB), Oneytrust, Prelude und Conformitee. [Biometric Update](https://www.biometricupdate.com/202604/idnow-partners-for-continuous-risk-intelligence-joins-french-eudi-wallet-team) · [NIS2-Pro](https://nis2-pro.fr/prestataires/idnow)
 
@@ -221,12 +221,12 @@ Quellen: [iDAKTO](https://www.idakto.com/?p=69) · [Namirial/Netheos](https://ww
 
 | Kategorie | Beispiele in Frankreich | Partnermodell | Baustein des Anbieters |
 | --- | --- | --- | --- |
-| EUDI-Ökosystem | iDAKTO, Unterzeichner der Absichtserklärung mit France Titres, ID Campus Angers | Co-Selling, Interoperabilität | EUDI-Connector, Rückfallverfahren |
-| KYC-Orchestratoren | Meelo (Lille, KYC, KYB, Bonität und Betrugserkennung in einer API, aktiv in 8 Ländern, über 60 Kunden laut eigenen Angaben) | Integration als zusätzliches Verfahren | ePass, Auto Video |
+| EUDI-Ökosystem | iDAKTO, Unterzeichner der Absichtserklärung mit France Titres, ID Campus Angers | Co-Selling, Interoperabilität | EUDI-Anbindung, Rückfallverfahren |
+| KYC-Orchestratoren | Meelo (Lille, KYC, KYB, Bonität und Betrugserkennung in einer API, aktiv in 8 Ländern, über 60 Kunden laut eigenen Angaben) | Integration als zusätzliches Verfahren | NFC-Chipprüfung, Video-Ident (automatisiert) |
 | Signaturplattformen ohne eigene Prüfung | Certyneo, Subnoto | White Label oder Referral | Identifizierung vor der QES |
 | Unabhängige Vertrauensdiensteanbieter | Veriffy (Trustech-Aussteller) | Technologiepartnerschaft | Identifizierung nach ETSI TS 119 461 |
-| eSIM und Telekom-Zulieferer | Watchdata Technologies France | Co-Selling bei Netzbetreibern | Auto Video, ePass |
-| Lesegeräte und Kioske | Adaptive Recognition | Gemeinsames Angebot Filiale plus Fernkanal | ePass, Auto Video |
+| eSIM und Telekom-Zulieferer | Watchdata Technologies France | Co-Selling bei Netzbetreibern | Video-Ident (automatisiert), NFC-Chipprüfung |
+| Lesegeräte und Kioske | Adaptive Recognition | Gemeinsames Angebot Filiale plus Fernkanal | NFC-Chipprüfung, Video-Ident (automatisiert) |
 | Spezialisierte Integratoren und Berater | regionale ESN, Compliance-Beratungen | Referral, Projektgeschäft | gesamte Plattform |
 
 Quellen: [Meelo](https://getmeelo.com/llms.txt) · [Meelo und Isalt](https://www.lejournaldesentreprises.com/breve/la-societe-de-gestion-parisienne-isalt-injecte-14-millions-deuros-dans-la-fintech-lilloise-meelo-2137598)
@@ -238,10 +238,10 @@ Was das für die Partnersuche bedeutet: Die großen französischen Namen der Ide
 ## Der Anbieter: Stand und Argumente
 
 - **Zertifizierungen:** eIDAS als Identifizierungsdienst nach ETSI TS 119 461 und ISO 27001 (Juli 2026).
-- **Vier Abläufe:** Auto Video, ePass (NFC für Pass, Personalausweis, Aufenthaltstitel), eID und ReIdent (wiederverwendbare Identität per Selfie).
+- **Vier Abläufe:** automatisiertes Video-Ident, NFC-Chipprüfung von Pass, Personalausweis und Aufenthaltstitel, eID sowie eine wiederverwendbare Identität per Selfie.
 - **Reichweite:** eine eigene Wallet-App mit vielen Millionen Nutzern in Europa.
 - **Ökosystem:** Zusammenarbeit mit deutschen Behörden und Verbänden zur EUDI Wallet; Zulassung im deutschen Gesundheitswesen.
-- **Weitere Produkte:** QES auf Basis der Identifizierung, EUDI-Connector, Lösung für digitalen Kundenkontakt.
+- **Weitere Produkte:** QES auf Basis der Identifizierung, EUDI-Anbindung, Lösung für digitalen Kundenkontakt.
 
 > *Vokabeln: Aufenthaltstitel = titre de séjour · Absichtserklärung = protocole d'accord · Zulassung = agrément*
 
@@ -307,10 +307,10 @@ Das französische BIP sank im dritten Quartal laut Insee um 0,2 %, die Arbeitslo
 
 1. eID und QES als Antwort auf die AMLR verkaufen, nicht das Video: „Bereiten Sie Juli 2027 jetzt vor.“
 2. Eine PVID-Strategie wählen: Zertifizierung mit Operator (das hybride Modell mit Prüfern im Hintergrund als Ansatz), Partnerschaft mit einem zertifizierten Anbieter oder Wette auf eID; das Verhältnis zwischen AMLR und PVID von einem französischen Anwalt prüfen lassen.
-3. ePass als Unterscheidungsmerkmal nutzen: NFC-Prüfung der CNIe, die nicht alle Wettbewerber anbieten.
+3. NFC-Chipprüfung als Unterscheidungsmerkmal nutzen: NFC-Prüfung der CNIe, die nicht alle Wettbewerber anbieten.
 4. Die deutschen Referenzen (Versicherer, Krankenkassen, Gesundheitswesen, Arbeit an der EUDI Wallet, eigene Wallet-App) als Beweis für Reife und Wallet-Fähigkeit nutzen.
 5. Zuerst paneuropäische Akteure ansprechen: Revolut, Treezor, MiCA-lizenzierte Krypto-Anbieter, Neobanken.
-6. ReIdent für Versicherer positionieren: Re-Identifizierung vor Auszahlungen in der Lebensversicherung, wo Identitätsdiebstahl die häufigste Betrugsart ist.
+6. Identitäts-Wiederverwendung für Versicherer positionieren: Re-Identifizierung vor Auszahlungen in der Lebensversicherung, wo Identitätsdiebstahl die häufigste Betrugsart ist.
 7. Telekom als Einstieg prüfen: Die Loi narcotrafic verlangt die Identitätsprüfung auch bei Prepaid, und der Anbieter hat in Deutschland bereits Telekom-Kunden.
 8. Das Partnerprogramm in Frankreich aufbauen: Integratoren, Versicherungsmakler und Beratungsfirmen als Vermittler.
 9. Zwei neue Märkte beobachten: Altersverifikation (Arcom) und Gesundheit (carte Vitale, Telemedizin).
