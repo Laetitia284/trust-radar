@@ -52,3 +52,19 @@ th{background:var(--accent-soft);font-weight:600;white-space:nowrap}
 .back{margin-top:30px}
 .foot{color:var(--muted);font:13px/1.5 system-ui,sans-serif;padding:20px;border-top:1px solid var(--line)}
 @media (max-width:520px){body{font-size:16px}.name{font-size:24px}h1{font-size:24px}}
+
+.masthead .wrap{position:relative}
+.subscribe{position:absolute;right:20px;top:2px;background:var(--accent);color:#fff;border:0;border-radius:4px;
+  padding:8px 14px;font:600 13px/1 system-ui,-apple-system,sans-serif;cursor:pointer}
+.subscribe:hover{filter:brightness(1.1)}
+.abo{border:0;border-radius:8px;padding:0;max-width:440px;width:calc(100% - 32px);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.abo::backdrop{background:rgba(0,0,0,.4)}
+.abo form{padding:22px 22px 18px;font:15px/1.4 system-ui,-apple-system,sans-serif;position:relative}
+.abo h2{margin:0 0 6px;border:0;padding:0;font-family:Georgia,serif}
+.abo label{display:block;margin:10px 0 0;font-size:13px;font-weight:600;color:#444}
+.abo input[type=email],.abo input[type=text]{display:block;width:100%;margin-top:4px;padding:9px 10px;border:1px solid #ccc;border-radius:4px;font:15px system-ui,sans-serif}
+.abo .row{display:flex;gap:10px}.abo .row label{flex:1}
+.abo .check{font-weight:400;font-size:12.5px;color:#555;display:flex;gap:8px;align-items:flex-start;margin-top:14px}
+.abo .send{margin-top:16px;width:100%;background:var(--accent);color:#fff;border:0;border-radius:4px;padding:11px;font:600 15px system-ui,sans-serif;cursor:pointer}
+.abo .close{position:absolute;right:10px;top:8px;background:none;border:0;font-size:24px;cursor:pointer;color:#888}
+@media (max-width:520px){.subscribe{top:0;padding:7px 10px}.name{padding-right:90px}}

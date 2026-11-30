@@ -11,3 +11,7 @@ permalink: /ausgabe/:year-:month-:day/
 timezone: Europe/Paris
 exclude:
   - README.md
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml

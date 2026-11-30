@@ -6,10 +6,12 @@
   <meta name="robots" content="noindex, nofollow">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% feed_meta %}
 </head>
 <body>
   <header class="masthead">
     <div class="wrap">
+      <button class="subscribe" type="button" onclick="document.getElementById('abo').showModal()">Abonnieren</button>
       <a class="brand" href="{{ '/' | relative_url }}">
         <span class="kicker">Trust Tech · France</span>
         <span class="name">Trust-Tech- &amp; AMLR-Radar</span>
@@ -22,6 +24,25 @@
       </nav>
     </div>
   </header>
+  <dialog id="abo" class="abo">
+    <form action="https://formsubmit.co/leti.baousson@gmail.com" method="POST">
+      <button class="close" type="button" aria-label="Schließen" onclick="this.closest('dialog').close()">×</button>
+      <h2>Radar abonnieren</h2>
+      <p class="intro">Nach Freigabe erhalten Sie jede neue Ausgabe per E-Mail (werktags und samstags).</p>
+      <label>E-Mail-Adresse<input type="email" name="email" required autocomplete="email"></label>
+      <div class="row">
+        <label>Vorname<input type="text" name="vorname" required autocomplete="given-name"></label>
+        <label>Name<input type="text" name="name" required autocomplete="family-name"></label>
+      </div>
+      <label>Funktion / Unternehmen<input type="text" name="funktion" required></label>
+      <label class="check"><input type="checkbox" name="einwilligung" value="ja" required> Ich bin einverstanden, dass meine Angaben ausschließlich für den Versand dieses Radars verwendet werden. Abmeldung jederzeit per Antwort auf eine E-Mail.</label>
+      <input type="hidden" name="_subject" value="Neue Abo-Anfrage: Trust-Tech- & AMLR-Radar">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="{{ '/danke/' | absolute_url }}">
+      <input type="text" name="_honey" style="display:none">
+      <button class="send" type="submit">Anfrage senden</button>
+    </form>
+  </dialog>
   <main class="wrap">
     {{ content }}
   </main>
