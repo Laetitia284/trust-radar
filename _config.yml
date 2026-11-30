@@ -1,0 +1,13 @@
+title: "Trust-Tech- & AMLR-Radar"
+description: "Tägliche Marktbeobachtung für den Anbieter in Frankreich"
+lang: de
+baseurl: "/trust-radar"
+url: "https://laetitia284.github.io"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: /ausgabe/:year-:month-:day/
+timezone: Europe/Paris
+exclude:
+  - README.md

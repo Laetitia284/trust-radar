@@ -1,0 +1,22 @@
+---
+layout: default
+nav: archiv
+title: Archiv
+permalink: /archiv/
+---
+<h1>Archiv</h1>
+<p class="intro">Alle Ausgaben der letzten zwölf Monate, nach Monat geordnet.</p>
+{% assign months = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
+{% assign names = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," %}
+{% for m in months %}
+  {% assign first = m.items.first %}
+  {% assign mi = first.date | date: "%-m" | minus: 1 %}
+  <section class="month">
+    <h2>{{ names[mi] }} {{ first.date | date: "%Y" }}</h2>
+    <ul class="days">
+    {% for q in m.items %}
+      <li><a href="{{ q.url | relative_url }}">{{ q.title }}</a></li>
+    {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

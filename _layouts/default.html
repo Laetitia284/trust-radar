@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="kicker">Trust Tech · France</span>
+        <span class="name">Trust-Tech- &amp; AMLR-Radar</span>
+      </a>
+      <nav>
+        <a href="{{ '/' | relative_url }}" {% if page.nav == 'heute' %}class="on"{% endif %}>Heute</a>
+        <a href="{{ '/archiv/' | relative_url }}" {% if page.nav == 'archiv' %}class="on"{% endif %}>Archiv</a>
+        <a href="{{ '/dossier/' | relative_url }}" {% if page.nav == 'dossier' %}class="on"{% endif %}>Hintergrund-Dossier</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="wrap foot">
+    Werktäglich aktualisiert · Texte auf Deutsch, schwierige Wörter in grau auf Französisch übersetzt.
+  </footer>
+</body>
+</html>

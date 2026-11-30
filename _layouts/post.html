@@ -1,0 +1,9 @@
+---
+layout: default
+nav: archiv
+---
+<article class="edition">
+  <p class="dateline">{{ page.date | date: "%d.%m.%Y" }}</p>
+  {{ content }}
+  <p class="back"><a href="{{ '/archiv/' | relative_url }}">← Alle Ausgaben</a></p>
+</article>

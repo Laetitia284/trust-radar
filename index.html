@@ -1,0 +1,24 @@
+---
+layout: default
+nav: heute
+title: Heute
+---
+{% assign p = site.posts.first %}
+<section class="hero">
+  <span class="label">Heute / À la une</span>
+  <span class="stamp">{{ p.date | date: "%d.%m.%Y" }}</span>
+</section>
+<article class="edition">
+  {{ p.content }}
+</article>
+{% if site.posts.size > 1 %}
+<section class="recent">
+  <h2>Letzte Ausgaben</h2>
+  <ul>
+  {% for q in site.posts offset:1 limit:5 %}
+    <li><a href="{{ q.url | relative_url }}">{{ q.title }}</a></li>
+  {% endfor %}
+  </ul>
+  <p><a href="{{ '/archiv/' | relative_url }}">Zum Archiv →</a></p>
+</section>
+{% endif %}
