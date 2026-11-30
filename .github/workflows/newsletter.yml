@@ -1,0 +1,42 @@
+name: Newsletter an Abonnenten
+
+on:
+  push:
+    branches: [main]
+    paths: ["_posts/**"]
+  workflow_dispatch:
+    inputs:
+      datei:
+        description: "Datei in _posts/ zum Testversand (leer = neueste Ausgabe)"
+        required: false
+
+jobs:
+  senden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install markdown
+      - name: Neue Ausgaben ermitteln
+        id: neu
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ -n "${{ github.event.inputs.datei }}" ]; then f="_posts/${{ github.event.inputs.datei }}"; else f=$(ls _posts/*.md | sort | tail -1); fi
+            echo "$f" > neue.txt
+          else
+            git diff --name-only --diff-filter=A "${{ github.event.before }}" "${{ github.sha }}" -- _posts/ > neue.txt 2>/dev/null || ls _posts/*.md | sort | tail -1 > neue.txt
+          fi
+          cat neue.txt
+      - name: Warten, bis die Website aktualisiert ist
+        run: sleep 90
+      - name: E-Mails senden
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SUBSCRIBERS: ${{ secrets.SUBSCRIBERS }}
+          SITE_URL: https://laetitia284.github.io/trust-radar/
+        run: python .github/scripts/send.py neue.txt
