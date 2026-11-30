@@ -188,6 +188,53 @@ Laut dem Anbieter Datakeen sind 2026 sechs KYC-Anbieter in Frankreich am präsen
 
 IDnow beschäftigt rund 130 Mitarbeiter in Frankreich (Cesson-Sévigné) und hat im April 2026 eine Absichtserklärung mit France Titres zur französischen EUDI-Wallet unterzeichnet, ebenso wie Namirial, Thales, Atos und andere. Weitere französische Nischenanbieter: Meelo (Betrugsprüfung, KYB), Oneytrust, Prelude und Conformitee. [Biometric Update](https://www.biometricupdate.com/202604/idnow-partners-for-continuous-risk-intelligence-joins-french-eudi-wallet-team) · [NIS2-Pro](https://nis2-pro.fr/prestataires/idnow)
 
+## Partner-Landschaft Frankreich: Entwicklung seit 2021
+
+Viele französische Identitätsanbieter, die früher als neutrale Partner infrage kamen, gehören heute zu größeren Gruppen. Die folgende Chronik zeigt, wer sich wem angeschlossen hat und wo dadurch Platz für den Anbieter entsteht.
+
+> *Vokabeln: sich anschließen = rejoindre*
+
+| Datum | Ereignis | Bedeutung für den Anbieter |
+| --- | --- | --- |
+| April 2021 | iDAKTO wird von der französischen Regierung ausgewählt, die App France Identité Numérique zu entwickeln; Start der App im Mai 2022 | iDAKTO ist der Technologiepartner hinter France Identité, möglicher Co-Selling-Partner auf Ausstellerseite |
+| 04.11.2021 | Namirial (Italien) schließt die Übernahme von Netheos (Montpellier, Fernidentifizierung und digitales Onboarding) ab; ab 01.10.2023 tritt Netheos unter der Marke Namirial auf | Ein französischer Spezialist wird Teil eines Vertrauensdienste-Konzerns und damit Wettbewerber statt Partner |
+| Januar 2022 | Docaposte übernimmt die Aktivitäten für elektronische Signatur und digitale Tresore von Idemia; im Februar 2023 folgt der Cybersicherheitsberater Thiqa (PKI, Signatur, IAM) | Docaposte baut eine eigene, staatsnahe Vertrauenskette auf und bleibt Wettbewerber |
+| 12.05.2022 | Checkout.com kündigt die Übernahme von Ubble an, Abschluss bis Ende 2022 geplant | Ubble gehört seitdem einem Zahlungsanbieter; Kunden, die einen neutralen Anbieter suchen, sind ansprechbar |
+| November 2023 | IN Groupe übernimmt das eID-Geschäft von Nexi | IN Groupe baut seine digitale Identität aus |
+| 01.10.2024 | Bpifrance beteiligt sich an Yousign | Die Signaturplattform erhält staatliche Rückendeckung |
+| November 2024 | IDnow gründet einen eigenen qualifizierten Vertrauensdiensteanbieter in Schweden | Wettbewerber holen QES ins eigene Haus |
+| 01.07.2025 | IN Groupe schließt die Übernahme von IDEMIA Smart Identity ab und zählt nun rund 4.000 Mitarbeiter | Größter französischer Identitätskonzern, Partner für Behördenprojekte, aber kaum für KYC |
+| 06.11.2025 | Yousign kündigt die Umbenennung in YouTrust für 2026 an; das Angebot umfasst nun auch Identitätsprüfung (KYC, PVID) | Signaturplattformen bauen eigene Identifizierung auf; Partner sind eher kleinere Plattformen ohne eigene Prüfung |
+| Februar 2026 | France Titres und zahlreiche Unternehmen unterzeichnen eine Absichtserklärung zur Einführung der EUDI-Wallet in Frankreich; ID Campus in Angers dient als Testraum | Zentrales Netzwerk der französischen Identitätsbranche, Einstiegspunkt für den Anbieter |
+| April 2026 | IDnow tritt der Absichtserklärung mit France Titres bei | Wettbewerber positionieren sich im EUDI-Ökosystem |
+| 16.06.2026 | iDAKTO übernimmt den Cybersicherheitsspezialisten Stelau | iDAKTO wächst und wird international sichtbarer |
+| 01.07.2026 | Namirial Wallet besteht die Interoperabilitätstests mit France Identité („France Identité Ready“) | Wallet-Anbieter treten in Frankreich an |
+| August 2026 | Fourthline wird qualifizierter Vertrauensdiensteanbieter; IDnow Trust Services wird für qualifizierte Attributsbescheinigungen zertifiziert | Unabhängige Vertrauensdiensteanbieter ohne eigene Identifizierung werden seltener und begehrter |
+| 31.08.2026 | Agnès Diallo verlässt die Spitze von IN Groupe | Neue Führung, neue Gesprächsgelegenheit |
+| 05.10.2026 | Die Generaldirektion für Unternehmen versammelt in Bercy über 100 Akteure zur European Business Wallet | Nächstes Feld nach der EUDI-Wallet: Identität von Unternehmen (KYB) |
+
+Quellen: [iDAKTO](https://www.idakto.com/?p=69) · [Namirial/Netheos](https://www.netheos.com/en/blog/namirial-owned-by-ambienta-completes-the-acquisition-of-netheos) · [Netheos wird Namirial](https://www.netheos.com/en/press/netheos-becomes-namirial-a-new-era-for-the-company-and-its-customers) · [Docaposte/Thiqa](https://siecledigital.fr/2023/02/01/docaposte-filiale-de-la-poste-soffre-le-cabinet-dexperts-en-cybersecurite-thiqa/) · [Checkout.com/Ubble](https://www.checkout.com/fr-fr/newsroom/checkout-com-to-acquire-ubble-to-increase-trust-and-safety-in-the-digital-economy) · [IN Groupe/Nexi](https://thepaypers.com/digital-identity-security-online-fraud/in-groupe-plans-to-acquire-idemia-smart-identity--1270240) · [Bpifrance/Yousign](https://www.bpifrance.com/2024/10/01/bpifrance-acquires-a-stake-in-yousign-to-accelerate-growth-of-the-sovereign-european-electronic-signature-platform/) · [IDnow QTSP](https://idnow.io/?p=263985) · [IN Groupe/IDEMIA](https://ingroupe.com/app/uploads/2025/06/cp-closing-isi-in-groupe-en-300625-final.pdf) · [YouTrust (Maddyness)](https://www.maddyness.com/2025/11/06/en-2026-yousign-deviendra-youtrust/) · [YouTrust Verify](https://yousign.com/yousign-becomes-youtrust) · [Absichtserklärung France Titres](https://www.idakto.com/wp-content/uploads/2026/08/mou-france-titres-eudi-wallet-aout-2026.pdf) · [IDnow und France Titres](https://www.biometricupdate.com/202604/idnow-partners-for-continuous-risk-intelligence-joins-french-eudi-wallet-team) · [iDAKTO/Stelau](https://www.idakto.com/?p=5844) · [Namirial Wallet](https://www.pagamentidigitali.it/?p=34361) · [Fourthline](https://www.fourthline.com/news/fourthline-trust-services-granted-status-as-qualified-trust-service-provider-in-the-eu) · [IDnow Attribute](https://idtechwire.com/fourthline-wins-qualified-trust-service-provider-status-in-the-eu/) · [IN Groupe Governance](https://ingroupe.com/news/evolution-in-in-groupes-governance/) · [European Business Wallet (DGE)](https://www.entreprises.gouv.fr/la-dge/actualites/european-business-wallet-ebw-le-futur-portefeuille-europeen-didentite-numerique)
+
+> *Vokabeln: Tresore = coffres-forts · Rückendeckung = soutien · Absichtserklärung = protocole d'accord · Attributsbescheinigungen = attestations d'attributs*
+
+### Partnerkategorien und Modelle
+
+| Kategorie | Beispiele in Frankreich | Partnermodell | Baustein des Anbieters |
+| --- | --- | --- | --- |
+| EUDI-Ökosystem | iDAKTO, Unterzeichner der Absichtserklärung mit France Titres, ID Campus Angers | Co-Selling, Interoperabilität | EUDI-Connector, Rückfallverfahren |
+| KYC-Orchestratoren | Meelo (Lille, KYC, KYB, Bonität und Betrugserkennung in einer API, aktiv in 8 Ländern, über 60 Kunden laut eigenen Angaben) | Integration als zusätzliches Verfahren | ePass, Auto Video |
+| Signaturplattformen ohne eigene Prüfung | Certyneo, Subnoto | White Label oder Referral | Identifizierung vor der QES |
+| Unabhängige Vertrauensdiensteanbieter | Veriffy (Trustech-Aussteller) | Technologiepartnerschaft | Identifizierung nach ETSI TS 119 461 |
+| eSIM und Telekom-Zulieferer | Watchdata Technologies France | Co-Selling bei Netzbetreibern | Auto Video, ePass |
+| Lesegeräte und Kioske | Adaptive Recognition | Gemeinsames Angebot Filiale plus Fernkanal | ePass, Auto Video |
+| Spezialisierte Integratoren und Berater | regionale ESN, Compliance-Beratungen | Referral, Projektgeschäft | gesamte Plattform |
+
+Quellen: [Meelo](https://getmeelo.com/llms.txt) · [Meelo und Isalt](https://www.lejournaldesentreprises.com/breve/la-societe-de-gestion-parisienne-isalt-injecte-14-millions-deuros-dans-la-fintech-lilloise-meelo-2137598)
+
+> *Vokabeln: Bonität = solvabilité*
+
+Was das für die Partnersuche bedeutet: Die großen französischen Namen der Identitätsprüfung sind inzwischen Teil von Konzernen oder bauen eigene Prüfungen auf (Namirial/Netheos, Checkout/Ubble, IN Groupe/IDEMIA, YouTrust). Die realistischen Partner sind deshalb kleinere Plattformen ohne eigene Identifizierung, KYC-Orchestratoren, spezialisierte Integratoren und das EUDI-Netzwerk rund um France Titres und ID Campus Angers. Ein Beitritt zu diesem Netzwerk wäre ein sichtbarer erster Schritt.
+
 ## Der Anbieter: Stand und Argumente
 
 - **Zertifizierungen:** eIDAS als Identifizierungsdienst nach ETSI TS 119 461 und ISO 27001 (Juli 2026).
