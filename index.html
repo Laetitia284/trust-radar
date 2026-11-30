@@ -4,6 +4,11 @@ nav: heute
 title: Heute
 ---
 {% assign p = site.posts.first %}
+<section class="notice">
+  <p><em>Hinweis für alle Leserinnen und Leser – so entsteht dieses Radar: Es wird jeden Werktag gegen 6:45 Uhr automatisch von einem KI-Assistenten (Claude von Anthropic) erstellt. Dieser führt mindestens 18 Websuchen auf Französisch, Deutsch und Englisch durch, wertet Fachmedien, Aufsichtsbehörden (AMLA, ACPR, BaFin u. a.), Datenleck-Meldungen und Branchenquellen aus, ordnet die Meldungen den Lösungen eines Identitätsanbieters zu („der Anbieter“) und veröffentlicht die Ausgabe auf dieser Website.</em></p>
+  <p><em>Bitte beachten: Das Radar erfasst ausschließlich öffentlich zugängliche Signale. Es ersetzt weder Netzwerk noch Kundenkontakt vor Ort noch Messebesuche und nennt nicht den richtigen Ansprechpartner im Unternehmen. Einzelne Signale sind schwach oder unpräzise; die Bewertung bleibt eine menschliche Entscheidung. Das Radar speichert keine Kontakthistorie und keine Ergebnisse. Als KI-generierter Inhalt kann es Fehler enthalten: Vor jeder Verwendung bitte die verlinkte Quelle prüfen. Keine Rechtsberatung.</em></p>
+  <blockquote><p><em>Vokabeln: Ansprechpartner = interlocuteur · Kontakthistorie = historique des contacts</em></p></blockquote>
+</section>
 <section class="hero">
   <span class="label">Heute / À la une</span>
   <span class="stamp">{{ p.date | date: "%d.%m.%Y" }}</span>

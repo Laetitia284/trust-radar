@@ -33,6 +33,9 @@ table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,-apple-system
   margin:8px 0 14px;display:block;overflow-x:auto}
 th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 th{background:var(--accent-soft);font-weight:600;white-space:nowrap}
+.notice{font-size:14.5px;line-height:1.55;color:#4a4f57;background:#fff;border:1px solid var(--line);
+  border-radius:6px;padding:14px 16px 4px;margin:0 0 22px}
+.notice blockquote{margin-top:4px}
 .recent,.month{margin-top:30px}
 .recent ul,.days{list-style:none;padding:0}
 .recent li,.days li{padding:8px 0;border-bottom:1px solid var(--line)}
