@@ -5,17 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% feed_meta %}
 </head>
 <body>
   <header class="masthead">
     <div class="wrap">
-      <button class="subscribe" type="button" onclick="document.getElementById('abo').showModal()">Abonnieren</button>
+      <div class="topbar">
       <a class="brand" href="{{ '/' | relative_url }}">
         <span class="kicker">Trust Tech · France</span>
         <span class="name">Trust-Tech- &amp; AMLR-Radar</span>
       </a>
+      <button class="subscribe" type="button" onclick="document.getElementById('abo').showModal()">Abonnieren</button>
+      </div>
       <nav>
         <a href="{{ '/' | relative_url }}" {% if page.nav == 'heute' %}class="on"{% endif %}>Heute</a>
         <a href="{{ '/archiv/' | relative_url }}" {% if page.nav == 'archiv' %}class="on"{% endif %}>Archiv</a>
